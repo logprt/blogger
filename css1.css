@@ -1,0 +1,22 @@
+body {padding: 0; margin: 0;}
+td {border: 1px solid;}
+a { 
+text-decoration: none;
+transition-property: background-color, color, transform;
+transition-duration: 2s; 
+}
+a:hover {background: red; transform: scale(1.1);}
+.d-b {display: block;}
+.d-ib {display: inline-block;}
+.t-1 {border-collapse: collapse; width: 100%;}
+.t-1 .a {width: 200px;}
+.ta-l {text-align: left;}
+.ta-r {text-align: right;}
+.ta-c {text-align: center;}
+.f-b {font-weight: 900;}
+
+/* Mobile */
+
+@media only screen and (max-width: 600px) {
+  .t-1 td {display: block; text-align: center; width: 100% !important;}
+}
